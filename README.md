@@ -7,7 +7,7 @@ I've spent 12 years on Los Angeles construction job sites: framing, plumbing, an
 - **[The Jobsite Playbook](https://thejobsiteplaybook.com)** – Plain-English guides for new handymen and small trades businesses in California: licensing, LLCs, insurance, and hands-on software comparisons like Jobber vs Housecall Pro.
 - **[DIY Fix Guide](https://diyfixguide.com)** – Step-by-step home repair guides written from real job-site experience.
 - **[SoCal Backyard Guide](https://socalyard.com)** – Backyard and outdoor living guides for Southern California homes.
-- **Photo-to-video service** – A [Fiverr gig](https://www.fiverr.com/idan_z) that turns photos into short videos, edited with Python scripts my AI agents wrote.
+- **Photo-to-video service** – A [Fiverr gig](https://www.fiverr.com/idan_z) that turns photos into short videos, edited with [Python scripts](https://github.com/Idantzror/photo-to-promo-video) my AI agents wrote.
 - **Coloring books** – A small line of kids' coloring books on Amazon KDP.
 
 ## How I work
